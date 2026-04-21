@@ -1,69 +1,67 @@
-# React + TypeScript + Vite
+# Desafio prático - App de agendamento de horarios para petshop.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![preview](.github/preview.png)
 
-Currently, two official plugins are available:
+> Neste desafio, criei uma todo list (Lista de tarefas) onde o usuário vai clicar no botão nova tarefa digitar uma tarefa e ela será adicionada a lista podendo depois ser editada ou marcada como cumprida e se preferir poderá excluir a terefa..
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## :dart: Desafio
 
-## Expanding the ESLint configuration
+- React
+- Typescript
+- Vite
+- react-router
+- Criar, Ler, Apagar e editar  tarefas.
+- Criação de layouts com tailwind;
+- CSS Flexbox;
+- Posicionamento de elementos;
+- CSS Grid;
+- Variáveis CSS;
+- pseudo-class e pseudo-elements;
+- Formulários HTML;
+- Input de texto;
+- Estilização de inputs com CSS3;
+- Estilização de formulários com CSS3;
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## :hammer_and_wrench: Tecnologias
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- React
+- React-router
+- typescript
+- vite
+- tailwind
+- Babel
+- Day.js
+- JSON Server (simulando uma API REST)
+- Git e Github
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## :trophy: Neste projeto aprendi
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- JavaScript - selecionar os elementos do projeto de diversas maneiras.
+- Criar funções e reaproveitá-las.
+- Criar elementos html dinamicamente durante o uso do aplicativo.
+- Criação e uso de API.
+- Semântica em HTML
+- Box Model
+- Display GRID
+- Acessibilidade
+- Tags semanticas
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- Entidade que regulamenta a semantica no Brasil [W3C](https://www.w3c.br/Padroes/WebSemantica)
+- Conceito da programação chamado <b>REFATORAÇÃO</b>: mudar algo interno na página sem estragar o que esta funcionando, é feito com a intenção de melhorar algo interno no código do site.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- Trabalhamos com alinhamento e espaçamento dos elementos
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Pseudo classes
+
+- background linear-gradient
+- Analizar um projeto com design feito no Figma;
+- Usar fontes do Google Fonts;
+- Posicionar os elementos na tela usando a propriedade
+ <strong>position: absolute, relative e fixed</strong>;
+
+
+## :mailbox_closed: Contatos
+
+> Email - rosendc30@gmail.com
+
+> Linkedin - https://www.linkedin.com/in/francisco-rosendo-a05623241

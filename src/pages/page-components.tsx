@@ -49,8 +49,8 @@ export default function PageComponents() {
                     <Badge loading>5</Badge>
                 </div>
                 <div>
-                    <Button icon={PlusIcon}> New Task </Button>
-                    <Button icon={CheckRegular} border="border" handling disabled> New Task </Button>
+                    <Button icon={PlusIcon} onClick={() => { }}> New Task </Button>
+                    <Button icon={CheckRegular} border="border" handling disabled onClick={() => { }}> New Task </Button>
                 </div>
                 <div className="flex gap-2">
                     <ButtonIcon icon={TrashIcon} variant="primary" size="sm" />
