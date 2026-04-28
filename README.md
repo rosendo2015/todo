@@ -32,6 +32,8 @@
 - Babel
 - Day.js
 - JSON Server (simulando uma API REST)
+- trabalhamos com arrays
+- maps e outras funções de array
 - Git e Github
 
 ## :trophy: Neste projeto aprendi
